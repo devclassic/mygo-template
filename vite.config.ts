@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
-    watch: { ignored: ['**/.mygo/**', '**/build/**'] },
+    watch: { ignored: ['**/.mygo/**', '**/dist/**'] },
   },
   build: {
     outDir: 'dist-ui',
