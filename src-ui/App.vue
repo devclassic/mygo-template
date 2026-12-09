@@ -9,14 +9,14 @@
 
 <script setup>
   import { reactive } from 'vue'
-  import { Native } from './bindings'
+  import { Bridge } from './bridge'
 
   const state = reactive({
     name: '',
   })
 
   const hello = async () => {
-    alert(await Native.hello(state.name))
+    alert(await Bridge.hello(state.name))
   }
 </script>
 

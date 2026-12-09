@@ -1,20 +1,13 @@
 package main
 
 import (
-	"fmt"
 	"log"
 
 	"github.com/egoist/mygo"
 )
 
-type Native struct{}
-
-func (Native) Hello(name string) any {
-	return fmt.Sprintf("你好，%s", name)
-}
-
 func main() {
-	mygo.Bind(&Native{})
+	mygo.Bind(NewBridge())
 
 	mygo.App.WhenReady(func() {
 		win := mygo.NewWindow(mygo.WindowOptions{

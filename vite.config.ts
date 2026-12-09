@@ -9,4 +9,7 @@ export default defineConfig({
     strictPort: true,
     watch: { ignored: ['**/.mygo/**', '**/build/**'] },
   },
+  build: {
+    outDir: 'dist-ui',
+  },
 })
